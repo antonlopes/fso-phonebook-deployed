@@ -5,8 +5,8 @@ const morgan = require('morgan')
 app.use(express.json())
 app.use(express.static('dist'))
 
-morgan.token('body', function (req) {
-  return req.method === 'POST' ? JSON.stringify(req.body) : ''
+morgan.token('body', function (request) {
+  return request.method === 'POST' ? JSON.stringify(request.body) : ''
 })
 
 app.use(
