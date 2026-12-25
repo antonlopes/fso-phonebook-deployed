@@ -1,0 +1,21 @@
+
+### Get all persons
+GET https://fso-phonebook-deployed.onrender.com/api/persons
+
+### Get a single person
+GET https://fso-phonebook-deployed.onrender.com/api/persons/1
+
+### Get phonebook information
+GET https://fso-phonebook-deployed.onrender.com/info
+
+### Create a new person
+POST https://fso-phonebook-deployed.onrender.com/api/persons
+Content-Type: application/json
+
+{
+  "name": "Test Person",
+  "number": "040-1234567"
+}
+
+### Delete a person
+DELETE https://fso-phonebook-deployed.onrender.com/api/persons/REPLACE_WITH_ID
