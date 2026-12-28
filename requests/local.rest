@@ -1,15 +1,18 @@
 
-### Get all persons
-GET http://localhost:3001/api/persons
+@baseUrl = http://localhost:3001
+@personId = REPLACE_WITH_PERSON_ID
 
-### Get a single person
-GET http://localhost:3001/api/persons/1
+### Get all persons
+GET {{baseUrl}}/api/persons
 
 ### Get phonebook information
-GET http://localhost:3001/info
+GET {{baseUrl}}/info
 
-### Create a new person
-POST http://localhost:3001/api/persons
+### Get a person
+GET {{baseUrl}}/api/persons/{{personId}}
+
+### Create a person
+POST {{baseUrl}}/api/persons
 Content-Type: application/json
 
 {
@@ -17,5 +20,14 @@ Content-Type: application/json
   "number": "040-1234567"
 }
 
+### Update a person
+PUT {{baseUrl}}/api/persons/{{personId}}
+Content-Type: application/json
+
+{
+  "name": "Test Person",
+  "number": "050-7654321"
+}
+
 ### Delete a person
-DELETE http://localhost:3001/api/persons/REPLACE_WITH_ID
+DELETE {{baseUrl}}/api/persons/{{personId}}
