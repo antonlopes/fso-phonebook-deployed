@@ -17,7 +17,7 @@ const personSchema = new mongoose.Schema({
   name: {
     type: String,
     minLength: 3,
-    required: true
+    required: [true, 'Name is required']
   },
   number: {
     type: String,
